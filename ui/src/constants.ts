@@ -1,0 +1,2 @@
+export const TESTNET_HELLO_WORLD_PACKAGE_ID = "0xd401e2b75c8ce5c5defdc6eabb042de4cbff91f29fb6599f106c12f9cff5c946";
+
